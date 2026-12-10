@@ -1,0 +1,32 @@
+{
+    "Pataka": {
+        "meaning": "Flag",
+        "description": "All fingers extended and joined together.",
+        "uses": "To describe forests, rivers, clouds, or to say 'Stop'."
+    },
+    "Tripataka": {
+        "meaning": "Three parts of the flag",
+        "description": "Ring finger is bent, others extended.",
+        "uses": "Crown, Tree, Vajra weapon, Raising flames."
+    },
+    "Ardhapataka": {
+        "meaning": "Half Flag",
+        "description": "Little finger is also bent alongside ring finger.",
+        "uses": "Leaves, Board, Knife, Tower."
+    },
+    "Kartarimukha": {
+        "meaning": "Scissors Face",
+        "description": "Index and Middle fingers extended and spread.",
+        "uses": "Separation, Death, Lightning, Sleeping alone."
+    },
+    "Mayura": {
+        "meaning": "Peacock",
+        "description": "Ring finger touches thumb tip, others extended.",
+        "uses": "Peacock, Creeper, Bird, Vomiting."
+    },
+    "Anjali": {
+        "meaning": "Salutation",
+        "description": "Two Pataka hands joined palm to palm.",
+        "uses": "Greeting God, Elders, or Teachers."
+    }
+}

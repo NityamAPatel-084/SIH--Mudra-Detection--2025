@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Mudra Learning Gallery</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --bg-color: #FFF3E0;
+            --header-text: #3E2723;
+            --primary: #D84315;
+            --card-white: #FFFFFF;
+            --text-grey: #6c757d;
+        }
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--header-text);
+            margin: 0; padding: 20px;
+            display: flex; flex-direction: column; align-items: center;
+        }
+        h1 { margin-top: 20px; margin-bottom: 40px; text-transform: uppercase; letter-spacing: 2px; border-bottom: 2px solid var(--primary); padding-bottom: 10px;}
+
+        /* GRID LAYOUT */
+        .mudra-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 30px;
+            width: 100%;
+            max-width: 1200px;
+        }
+
+        .mudra-card {
+            background: var(--card-white);
+            border-radius: 20px;
+            padding: 30px;
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(62, 39, 35, 0.05);
+            transition: all 0.3s;
+            border: 2px solid transparent;
+            text-decoration: none;
+            display: flex; flex-direction: column; align-items: center;
+        }
+
+        .mudra-card:hover {
+            transform: translateY(-8px);
+            border-color: var(--primary);
+            box-shadow: 0 12px 30px rgba(216, 67, 21, 0.15);
+        }
+
+        .icon { font-size: 3rem; margin-bottom: 15px; color: var(--primary); }
+        .title { font-size: 1.5rem; font-weight: bold; color: var(--header-text); margin-bottom: 10px; }
+        .desc { color: var(--text-grey); font-size: 0.9rem; line-height: 1.4; margin-bottom: 20px; }
+        
+        .start-btn {
+            background: var(--primary); color: white;
+            padding: 10px 25px; border-radius: 25px;
+            font-weight: bold; text-transform: uppercase; font-size: 0.85rem;
+            margin-top: auto;
+        }
+    </style>
+</head>
+<body>
+    <h1>Mudra Learning Gallery</h1>
+
+    <div class="mudra-grid">
+        
+        <!-- BUTTON 1: Pataka -->
+        <!-- The href="/practice/Pataka" is sending 'Pataka' to Python -->
+        <a href="/practice/Mayura" class="mudra-card">
+            <div class="icon">✋</div>
+            <div class="title">Pataka</div>
+            <div class="desc">Flag Pose</div>
+            <div class="start-btn">Practice</div>
+        </a>
+
+        <!-- BUTTON 2: Tripataka -->
+        <a href="/practice/Tripataka" class="mudra-card">
+            <div class="icon">🤞</div>
+            <div class="title">Tripataka</div>
+            <div class="desc">Three parts of flag</div>
+            <div class="start-btn">Practice</div>
+        </a>
+
+        <!-- BUTTON 3: Anjali -->
+        <a href="/practice/Anjali" class="mudra-card">
+            <div class="icon">🙏</div>
+            <div class="title">Anjali</div>
+            <div class="desc">Salutation Pose</div>
+            <div class="start-btn">Practice</div>
+        </a>
+
+        <!-- ADD MORE BUTTONS HERE MANUALLY -->
+        <!-- Example:
+        <a href="/practice/YOUR_MUDRA_NAME" class="mudra-card">
+            <div class="icon">✨</div>
+            <div class="title">Display Name</div>
+            <div class="desc">Description</div>
+            <div class="start-btn">Practice</div>
+        </a>
+        -->
+
+    </div>
+</body>
+</html>

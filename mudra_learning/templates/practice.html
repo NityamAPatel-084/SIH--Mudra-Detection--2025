@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Practice Mode</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --bg-color: #FFF3E0;
+            --header-text: #3E2723;
+            --primary: #D84315;
+            --success: #2E7D32;
+            --error: #C62828;
+            --warning: #F57C00;
+        }
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--header-text);
+            margin: 0; display: flex; flex-direction: column; align-items: center; min-height: 100vh;
+        }
+        
+        .practice-header { text-align: center; margin-top: 20px; margin-bottom: 20px; }
+        .label { font-size: 1rem; color: #777; text-transform: uppercase; letter-spacing: 2px; }
+        .target-name { font-size: 3rem; font-weight: 800; color: var(--primary); margin: 5px 0; }
+        .target-desc { font-size: 1.1rem; color: #5D4037; max-width: 600px; line-height: 1.5; }
+
+        /* SPLIT VIEW LAYOUT */
+        .workspace {
+            display: flex;
+            gap: 30px;
+            justify-content: center;
+            align-items: flex-start;
+            flex-wrap: wrap;
+            width: 95%;
+            max-width: 1400px;
+        }
+
+        /* REFERENCE CARD (UPDATED FOR GRID) */
+        .ref-card {
+            background: white;
+            padding: 20px;
+            border-radius: 20px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            text-align: center;
+            width: 450px;
+            min-height: 300px;
+            display: flex; flex-direction: column; justify-content: center; align-items: center;
+        }
+        
+        .ref-label { font-weight: bold; color: var(--primary); margin-bottom: 15px; display: block; text-transform: uppercase; font-size: 0.9rem; width: 100%; }
+
+        /* 2x2 IMAGE GRID */
+        .img-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+            width: 100%;
+        }
+        
+        .img-item {
+            width: 100%;
+            aspect-ratio: 1; /* Keeps them square */
+            object-fit: cover;
+            border-radius: 10px;
+            border: 2px solid #EEE;
+            background: #f9f9f9;
+        }
+
+        /* Missing Image Placeholder */
+        .placeholder {
+            display: flex; justify-content: center; align-items: center;
+            background: #f0f0f0; color: #ccc; font-size: 2rem;
+            border-radius: 10px; border: 2px dashed #ddd;
+            aspect-ratio: 1;
+        }
+
+        /* WEBCAM CARD */
+        .video-container {
+            position: relative;
+            width: 640px; height: 480px;
+            border: 8px solid #FFF; border-radius: 20px;
+            box-shadow: 0 10px 40px rgba(62, 39, 35, 0.15);
+            background: #000; overflow: hidden;
+        }
+        .video-container img { width: 100%; height: 100%; object-fit: cover; }
+
+        /* GUIDANCE BAR */
+        .guidance-box {
+            margin-top: 20px;
+            background: #FFF;
+            padding: 15px 30px;
+            border-radius: 50px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--primary);
+            min-width: 300px;
+            text-align: center;
+            border: 2px solid var(--primary);
+        }
+
+        /* STATUS OVERLAY */
+        .status-overlay {
+            position: absolute; bottom: 0; left: 0; width: 100%;
+            background: rgba(0,0,0,0.8); color: white;
+            padding: 15px; text-align: center; font-size: 1.2rem;
+            transition: background 0.3s;
+        }
+        .match { background: rgba(46, 125, 50, 0.95); } 
+        .almost { background: rgba(245, 124, 0, 0.9); }
+        .wrong { background: rgba(198, 40, 40, 0.9); }
+        .waiting { background: rgba(0,0,0,0.8); }
+
+        .nav-btn {
+            margin-top: 30px; text-decoration: none; color: var(--header-text);
+            border: 2px solid var(--header-text); padding: 10px 30px; border-radius: 30px;
+            font-weight: bold; transition: 0.3s; margin-bottom: 50px;
+        }
+        .nav-btn:hover { background: var(--header-text); color: white; }
+
+    </style>
+</head>
+<body>
+
+    <div class="practice-header">
+        <div class="label">Practice Goal</div>
+        <div class="target-name">{{ target_name }}</div>
+        <div class="target-desc">{{ details.description }}</div>
+    </div>
+
+    <div class="workspace">
+        <!-- REFERENCE PHOTOS (4 Grid) -->
+        <div class="ref-card">
+            <span class="ref-label">Reference Images</span>
+            
+            <div class="img-grid">
+                <!-- 
+                    NEW SIMPLIFIED PATH LOGIC:
+                    Folder: static/images/{MudraName}/
+                    Files:  1.jpg, 2.jpg, 3.jpg, 4.jpg
+                -->
+
+                <!-- Image 1 -->
+                <img class="img-item" src="{{ url_for('static', filename='images/' + target_name + '/1.jpg') }}" 
+                     onerror="this.style.display='none'; document.getElementById('ph1').style.display='flex';">
+                <div id="ph1" class="placeholder" style="display:none;">1</div>
+
+                <!-- Image 2 -->
+                <img class="img-item" src="{{ url_for('static', filename='images/' + target_name + '/2.jpg') }}" 
+                     onerror="this.style.display='none'; document.getElementById('ph2').style.display='flex';">
+                <div id="ph2" class="placeholder" style="display:none;">2</div>
+
+                <!-- Image 3 -->
+                <img class="img-item" src="{{ url_for('static', filename='images/' + target_name + '/3.jpg') }}" 
+                     onerror="this.style.display='none'; document.getElementById('ph3').style.display='flex';">
+                <div id="ph3" class="placeholder" style="display:none;">3</div>
+
+                <!-- Image 4 -->
+                <img class="img-item" src="{{ url_for('static', filename='images/' + target_name + '/4.jpg') }}" 
+                     onerror="this.style.display='none'; document.getElementById('ph4').style.display='flex';">
+                <div id="ph4" class="placeholder" style="display:none;">4</div>
+            </div>
+            
+        </div>
+
+        <!-- WEBCAM -->
+        <div>
+            <div class="video-container">
+                <img src="{{ url_for('video_feed') }}" alt="Camera">
+                <div id="feedback-bar" class="status-overlay waiting">Align your hand...</div>
+            </div>
+            
+            <!-- GUIDANCE TEXT -->
+            <div style="display: flex; justify-content: center;">
+                <div id="guidance-text" class="guidance-box">
+                    Waiting for hand...
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <a href="/" class="nav-btn"><i class="fas fa-arrow-left"></i> Back to Gallery</a>
+
+    <!-- PYTHON BACKEND POLLING SCRIPT -->
+    <script>
+        const targetMudra = "{{ target_name }}";
+        const feedbackBar = document.getElementById('feedback-bar');
+        const guidanceText = document.getElementById('guidance-text');
+
+        setInterval(async () => {
+            try {
+                const response = await fetch('/status');
+                const data = await response.json();
+
+                guidanceText.innerText = data.feedback;
+                
+                if (data.prediction === targetMudra) {
+                    if (data.confidence > 40) {
+                        feedbackBar.innerText = "Excellent! Correct Mudra ✅";
+                        feedbackBar.className = "status-overlay match";
+                        guidanceText.style.borderColor = "#2E7D32"; 
+                        guidanceText.style.color = "#2E7D32"; 
+                    } else {
+                        feedbackBar.innerText = `Almost there... (${data.confidence}%)`;
+                        feedbackBar.className = "status-overlay almost";
+                    }
+                } 
+                else if (data.prediction === "Show Hand") {
+                    feedbackBar.innerText = "Show your hand...";
+                    feedbackBar.className = "status-overlay waiting";
+                }
+                else {
+                    feedbackBar.innerText = `Incorrect`;
+                    feedbackBar.className = "status-overlay wrong";
+                    guidanceText.style.borderColor = "#D84315"; 
+                    guidanceText.style.color = "#D84315"; 
+                }
+
+            } catch (e) {}
+        }, 150);
+    </script>
+</body>
+</html>

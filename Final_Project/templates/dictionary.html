@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mudra Dictionary</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='dictionary.css') }}">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">
+                    <div class="om-icon">
+                        <span class="om-symbol">ॐ</span>
+                    </div>
+                    <span>HastaGuru</span>
+                </div>
+                <div class="nav-menu">
+                    <a href="/dashboard" class="nav-link">Dashboard</a>
+                    <a href="/recognition" class="nav-link">Recognition</a>
+                    <a href="/dictionary" class="nav-link active">Dictionary</a>
+                    <a href="/learn" class="nav-link">Learn</a>
+                    <a href="tech.html" class="nav-link">Technology</a>
+                </div>
+                <div class="nav-actions">
+                    <a href="index.html" class="btn btn-outline btn-sm">Logout</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <header>
+        <h1>Mudra Dictionary</h1>
+        <div class="controls">
+            <input type="text" id="search-input" placeholder="Search Mudras...">
+            <select id="category-filter">
+                <option value="all">All Categories</option>
+                <option value="Asamyuta (Single Hand)">Asamyuta (Single Hand)</option>
+                <option value="Samyuta (Double Hand)">Samyuta (Double Hand)</option>
+            </select>
+        </div>
+    </header>
+
+    <main id="mudra-container">
+        <p class="loading">Loading Mudras...</p>
+    </main>
+
+    <div id="mudra-modal" class="modal hidden">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <div class="modal-body">
+                <div class="modal-image-container">
+                    <img id="modal-img" src="" alt="Mudra Detail">
+                </div>
+                <div class="modal-text">
+                    <h2 id="modal-title"></h2>
+                    <span id="modal-category" class="badge"></span>
+                    <h3>Description</h3>
+                    <p id="modal-desc"></p>
+                    <h3>Formation</h3>
+                    <p id="modal-formation"></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="{{ url_for('static', filename='dictionary.js') }}"></script>
+</body>
+</html>

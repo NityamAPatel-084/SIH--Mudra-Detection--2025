@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Mudra Recognition</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles_dasboard.css') }}">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">
+                    <div class="om-icon">
+                        <span class="om-symbol">ॐ</span>
+                    </div>
+                    <span>HastaGuru</span>
+                </div>
+                <div class="nav-menu">
+                    <a href="/dashboard" class="nav-link active">Dashboard</a>
+                    <a href="/recognition" class="nav-link">Recognition</a>
+                    <a href="/dictionary" class="nav-link">Dictionary</a>
+                    <a href="/learn" class="nav-link">Learn</a>
+                    <a href="tech.html" class="nav-link">Technology</a>
+                </div>
+                <div class="nav-actions">
+                    <span id="user-welcome">Welcome!</span>
+                    <a href="/" class="btn btn-outline btn-sm">Logout</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container page-content">
+        <div class="page-header">
+            <h1>Dashboard</h1>
+            <p>Welcome back! Here's your learning overview</p>
+        </div>
+
+        <div class="user-profile-card card">
+            <div class="card-content">
+                <div class="profile-header">
+                    <div class="profile-avatar">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                            <circle cx="12" cy="7" r="4"></circle>
+                        </svg>
+                    </div>
+                    <div class="profile-info">
+                        <h2 id="profile-name">User Name</h2>
+                        <p id="profile-email">user@example.com</p>
+                        <p class="member-since"><span id="member-date">December 2025</span></p>
+                    </div>
+                    <div class="profile-stats">
+                        <div class="stat-box">
+                            <div class="stat-value" id="total-accuracy">92%</div>
+                            <div class="stat-label">Accuracy</div>
+                        </div>
+                        <div class="stat-box">
+                            <div class="stat-value" id="hours-learnt">45</div>
+                            <div class="stat-label">Hours Learnt</div>
+                        </div>
+                        <div class="stat-box">
+                            <div class="stat-value" id="certifications">2</div>
+                            <div class="stat-label">Certifications</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="dashboard-main-grid">
+            <div class="card stat-card-dashboard">
+                <div class="card-content">
+                    <div class="stat-icon-dashboard">🔥</div>
+                    <h3>Current Streak</h3>
+                    <div class="stat-big">7 Days</div>
+                    <p>Keep it up! Practice daily to maintain your streak</p>
+                </div>
+            </div>
+
+            <div class="card stat-card-dashboard">
+                <div class="card-content">
+                    <div class="stat-icon-dashboard">🎯</div>
+                    <h3>Accuracy Score</h3>
+                    <div class="stat-big">92%</div>
+                    <p>Your average mudra recognition accuracy</p>
+                </div>
+            </div>
+        </div>
+
+        <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 2rem; margin-bottom: 2rem;">
+            <div class="card">
+                <div class="card-header">
+                    <h2>Upcoming Seminars</h2>
+                    <p>Don't miss your next learning session</p>
+                </div>
+                <div class="card-content">
+                    <div class="events-grid" style="grid-template-columns: 1fr;">
+                        <div class="event-card">
+                            <div class="event-date">DEC 12</div>
+                            <h3>Graceful Mudra Techniques Workshop</h3>
+                            <p>6:00 PM IST • Guru Shantala Devi</p>
+                        </div>
+                        <div class="event-card">
+                            <div class="event-date">DEC 18</div>
+                            <h3>Advanced Samyuta Hastas Practice</h3>
+                            <p>4:30 PM IST • Dr. Raghavan</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header">
+                    <h2>Upcoming Events</h2>
+                    <p>Competitions and performances for you</p>
+                </div>
+                <div class="card-content">
+                    <div class="events-grid" style="grid-template-columns: 1fr;">
+                        <div class="event-card">
+                            <div class="event-date">JAN 05</div>
+                            <h3>National Mudra Championship</h3>
+                            <p>10:00 AM IST • Registration Open</p>
+                        </div>
+                        <div class="event-card">
+                            <div class="event-date">JAN 13</div>
+                            <h3>Classical Dance Expo 2025</h3>
+                            <p>All-day • Bangalore Convention Center</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="dashboard-bottom-grid">
+            <div class="card">
+                <div class="card-header">
+                    <h2>Achievements</h2>
+                    <p>Badges you've earned</p>
+                </div>
+                <div class="card-content">
+                    <div class="achievements-grid">
+                        <div class="achievement-badge">
+                            <div class="badge-icon">🏆</div>
+                            <div class="badge-name">First Mudra</div>
+                        </div>
+                        <div class="achievement-badge">
+                            <div class="badge-icon">⭐</div>
+                            <div class="badge-name">10 Day Streak</div>
+                        </div>
+                        <div class="achievement-badge">
+                            <div class="badge-icon">🎓</div>
+                            <div class="badge-name">Course Complete</div>
+                        </div>
+                        <div class="achievement-badge">
+                            <div class="badge-icon">💯</div>
+                            <div class="badge-name">Perfect Score</div>
+                        </div>
+                        <div class="achievement-badge locked">
+                            <div class="badge-icon">🔒</div>
+                            <div class="badge-name">Master Level</div>
+                        </div>
+                        <div class="achievement-badge locked">
+                            <div class="badge-icon">🔒</div>
+                            <div class="badge-name">50 Mudras</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header">
+                    <h2>Certificates</h2>
+                    <p>Your completed achievements</p>
+                </div>
+                <div class="card-content">
+                    <div class="achievements-grid" style="grid-template-columns: repeat(2, 1fr);">
+                        <div class="achievement-badge">
+                            <div class="badge-icon">🎓</div>
+                            <div class="badge-name">Asamyuta Hastas – Beginner</div>
+                        </div>
+                        <div class="achievement-badge">
+                            <div class="badge-icon">📜</div>
+                            <div class="badge-name">Samyuta Hastas – Intermediate</div>
+                        </div>
+                        <div class="achievement-badge">
+                            <div class="badge-icon">🏅</div>
+                            <div class="badge-name">Mudra Recognition Basics</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script type="module" src="{{ url_for('static', filename='script_dashboard.js') }}"></script>
+</body>
+</html>

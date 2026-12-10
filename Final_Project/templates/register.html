@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mudra Learning - Register</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style_login.css') }}">
+</head>
+<body>
+
+    <div class="container">
+        <div class="logo-area">💃</div>
+        
+        <h2>Create Your Account</h2>
+        <p class="subtext">Join the Bharatanatyam Mudra Learning Community</p>
+
+        <form id="registerForm">
+            <div class="input-group">
+                <input type="text" id="fullName" placeholder="Enter your full name" required>
+            </div>
+            <div class="input-group">
+                <input type="text" id="username" placeholder="Choose a username" required>
+            </div>
+            <div class="input-group">
+                <input type="tel" id="mobile" placeholder="Enter your mobile number" required>
+            </div>
+            <div class="input-group">
+                <input type="email" id="regEmail" placeholder="Enter your email" required>
+            </div>
+            <div class="input-group">
+                <input type="password" id="regPassword" placeholder="Create password" required>
+            </div>
+            <div class="input-group">
+                <input type="password" id="confirmPassword" placeholder="Confirm password" required>
+            </div>
+
+            <button type="submit" class="btn-primary">Create Account</button>
+        </form>
+
+        <p class="footer-text">
+            Already have an account? <a href="./login.html">Sign In</a>
+        </p>
+    </div>
+
+    <script type="module" src="{{ url_for('static', filename='app_login.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Testing...</title>
+    <style>
+        :root {
+            --bg-color: #FFF3E0;
+            --header-text: #3E2723;
+            --primary: #D84315;
+            --success: #2E7D32;
+            --card-white: #FFFFFF;
+        }
+        body {
+            background: var(--bg-color); color: var(--header-text); font-family: 'Segoe UI', sans-serif;
+            display: flex; flex-direction: column; align-items: center; justify-content: center;
+            min-height: 100vh; margin: 0;
+        }
+        
+        .target-box { 
+            background: var(--card-white); padding: 25px 60px; border-radius: 20px; 
+            margin-bottom: 30px; text-align: center;
+            box-shadow: 0 10px 30px rgba(62, 39, 35, 0.1); 
+            border-top: 6px solid var(--primary);
+        }
+        h2 { margin: 10px 0; font-size: 3.5rem; color: var(--primary); font-weight: 800; }
+        p { color: #6D4C41; font-weight: bold; text-transform: uppercase; letter-spacing: 2px; margin: 0; }
+
+        .video-container { 
+            border: 10px solid #FFF; border-radius: 20px; overflow: hidden; 
+            box-shadow: 0 20px 50px rgba(62, 39, 35, 0.2); 
+            width: 640px; height: 480px; background: #000;
+            outline: 2px solid #FFE0B2;
+        }
+        img { width: 100%; height: 100%; object-fit: cover; }
+
+        #submit-btn {
+            margin-top: 40px; padding: 18px 60px; font-size: 1.3rem; border-radius: 50px;
+            border: none; cursor: not-allowed; background: #CCC; color: #666; 
+            transition: 0.3s; font-weight: bold; text-decoration: none; text-transform: uppercase;
+        }
+        #submit-btn.enabled {
+            background: var(--success); color: white; cursor: pointer;
+            box-shadow: 0 8px 25px rgba(46, 125, 50, 0.4);
+        }
+        #submit-btn.enabled:hover { transform: translateY(-3px); }
+    </style>
+</head>
+<body>
+
+    <div class="target-box">
+        <p>Perform This Mudra</p>
+        <h2 id="target-name">Loading...</h2>
+        <p id="progress" style="color: #888; margin-top: 10px;">0 / ?</p>
+    </div>
+
+    <div class="video-container">
+        <img src="{{ url_for('video_feed') }}">
+    </div>
+
+    <a href="/submit_test" id="submit-btn">Submit Test</a>
+
+    <script>
+        const targetLabel = document.getElementById('target-name');
+        const progressLabel = document.getElementById('progress');
+        const submitBtn = document.getElementById('submit-btn');
+
+        setInterval(async () => {
+            try {
+                const res = await fetch('/status');
+                const data = await res.json();
+
+                if (data.completed) {
+                    targetLabel.innerText = "Test Complete! 🎉";
+                    targetLabel.style.color = "#2E7D32";
+                    submitBtn.classList.add('enabled');
+                    submitBtn.style.pointerEvents = "auto"; 
+                } else {
+                    targetLabel.innerText = data.target;
+                }
+                
+                progressLabel.innerText = `Question: ${data.index + 1} / ${data.total}`;
+            } catch(e) {}
+        }, 200);
+        
+        submitBtn.addEventListener('click', function(e) {
+            if (!this.classList.contains('enabled')) e.preventDefault();
+        });
+    </script>
+</body>
+</html>

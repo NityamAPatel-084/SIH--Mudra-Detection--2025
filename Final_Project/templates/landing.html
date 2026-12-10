@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mudra Recognition Platform</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">
+                    <div class="om-icon">
+                        <span class="om-symbol">ॐ</span>
+                    </div>
+                    <span>HastaGuru</span>
+                </div>
+                <div class="nav-actions">
+                    <a href="/login" class="btn btn-primary">Get Started</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-content">
+                    <h1>Master Bharatnatyam Mudras with AI</h1>
+                    <p class="hero-text">
+                        Learn, practice, and perfect your Bharatnatyam mudras with our AI-powered recognition platform. 
+                        Track your progress, access comprehensive learning resources, and join a community of passionate dancers.
+                    </p>
+                    <a href="/login" class="btn btn-primary btn-lg">Start Learning Now</a>
+                </div>
+                <div class="hero-image">
+                    <img src="https://images.unsplash.com/photo-1651512186979-737021ace442?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxpbmRpYW4lMjBjbGFzc2ljYWwlMjBkYW5jZXxlbnwxfHx8fDE3NjQ4NDQ0NjR8MA&ixlib=rb-4.1.0&q=80&w=1080" 
+                         alt="Bharatnatyam Dance" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="recognition" class="content-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>AI-Powered Mudra Recognition</h2>
+                <p>Get instant feedback on your hand gestures with our advanced AI technology</p>
+            </div>
+            <div class="feature-showcase">
+                <div class="showcase-image">
+                    <img src="./static/l_1.jpg" 
+                         alt="Mudra Recognition" />
+                </div>
+                <div class="showcase-content">
+                    <h3>Real-time Recognition & Analysis</h3>
+                    <ul class="feature-list">
+                        <li>Upload images of your mudras</li>
+                        <li>Instant mudra identification</li>
+                        <li>Accuracy percentage feedback</li>
+                        <li>Personalized improvement suggestions</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="dictionary" class="content-section alt-bg">
+        <div class="container">
+            <div class="section-header">
+                <h2>Comprehensive Mudra Dictionary</h2>
+                <p>Explore our extensive database of Bharatnatyam mudras</p>
+            </div>
+            <div class="feature-showcase reverse">
+                <div class="showcase-image">
+                    <img src="./static/l_2.jpg" 
+                         alt="Mudra Dictionary" />
+                </div>
+                <div class="showcase-content">
+                    <h3>Learn Every Mudra in Detail</h3>
+                    <ul class="feature-list">
+                        <li>Asamyuta Hastas (29 single-hand gestures)</li>
+                        <li>Samyuta Hastas (21 combined gestures)</li>
+                        <li>Detailed meanings and applications</li>
+                        <li>Search and filter by category</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="seminars" class="content-section alt-bg">
+        <div class="container">
+            <div class="section-header">
+                <h2>Upcoming Learning Seminars</h2>
+                <p>Join live workshops with expert Bharatnatyam instructors</p>
+            </div>
+            <div class="events-grid">
+                <div class="event-card">
+                    <div class="event-date">DEC 10</div>
+                    <h3>Advanced Asamyuta Hastas Workshop</h3>
+                    <p>6:00 PM IST • Dr. Priya Sharma</p>
+                </div>
+                <div class="event-card">
+                    <div class="event-date">DEC 15</div>
+                    <h3>Mudra Precision Techniques</h3>
+                    <p>5:30 PM IST • Guru Lakshmi Natarajan</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="competitions" class="content-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Mudra Recognition Competitions</h2>
+                <p>Showcase your skills and win exciting prizes</p>
+            </div>
+            <div class="competition-highlight">
+                <div class="competition-content">
+                    <h3>National Mudra Recognition Challenge</h3>
+                    <p>Test your mudra accuracy against dancers from across the country</p>
+                    <div class="competition-details">
+                        <div class="detail-item">
+                            <strong>Date:</strong> December 20, 2025
+                        </div>
+                        <div class="detail-item">
+                            <strong>Prize:</strong> ₹50,000
+                        </div>
+                        <div class="detail-item">
+                            <strong>Registration:</strong> Open Now
+                        </div>
+                    </div>
+                    <a href="/login" class="btn btn-primary">Register Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="content-section alt-bg" id="about-us-section">
+        <div class="container">
+            <div class="aboutus-header">
+                <h1>About Us</h1>
+                <p class="aboutus-subtitle">
+                    Passionate technologists and Bharatnatyam enthusiasts dedicated to preserving traditional art through innovation
+                </p>
+            </div>
+
+            <div class="card vision-card">
+                <div class="card-content">
+                    <div class="vision-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                            <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7z"></path>
+                            <circle cx="12" cy="12" r="3"></circle>
+                        </svg>
+                    </div>
+                    <h2>Our Vision</h2>
+                    <p>
+                        To become the world's leading platform for digital Bharatnatyam education, making this ancient and 
+                        beautiful art form accessible to every aspiring dancer regardless of their location. We envision a future 
+                        where technology and tradition seamlessly blend to preserve cultural heritage while empowering the next 
+                        generation of artists.
+                    </p>
+                </div>
+            </div>
+
+            <div class="values-section">
+                <h2 class="section-title">Our Values</h2>
+                <div class="values-grid">
+                    <div class="value-card">
+                        <div class="value-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                                <path d="M2 17l10 5 10-5"></path>
+                                <path d="M2 12l10 5 10-5"></path>
+                            </svg>
+                        </div>
+                        <h3>Excellence</h3>
+                        <p>We strive for the highest quality in both our technology and cultural representation</p>
+                    </div>
+                    <div class="value-card">
+                        <div class="value-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                            </svg>
+                        </div>
+                        <h3>Authenticity</h3>
+                        <p>Preserving the true essence and tradition of Bharatnatyam in every feature we build</p>
+                    </div>
+                    <div class="value-card">
+                        <div class="value-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <path d="M8 14s1.5 2 4 2 4-2 4-2"></path>
+                                <line x1="9" y1="9" x2="9.01" y2="9"></line>
+                                <line x1="15" y1="9" x2="15.01" y2="9"></line>
+                            </svg>
+                        </div>
+                        <h3>Community</h3>
+                        <p>Building a supportive global community of learners and practitioners</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="team-section">
+                <h2 class="section-title">Meet Our Team</h2>
+                <div class="team-grid">
+                    <div class="team-card">
+                        <div class="team-avatar">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                                <circle cx="12" cy="7" r="4"></circle>
+                            </svg>
+                        </div>
+                        <h3>Riya Shahi</h3>
+                        <p class="team-role">Team Lead</p>
+                    </div>
+                    <div class="team-card">
+                        <div class="team-avatar">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                                <circle cx="12" cy="7" r="4"></circle>
+                            </svg>
+                        </div>
+                        <h3>Mitanshu Shah</h3>
+                        <p class="team-role">AI/ML</p>
+                    </div>
+                    <div class="team-card">
+                        <div class="team-avatar">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                                <circle cx="12" cy="7" r="4"></circle>
+                            </svg>
+                        </div>
+                        <h3>Avinash Shinde</h3>
+                        <p class="team-role"></p>
+                    </div>
+                    <div class="team-card">
+                        <div class="team-avatar">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                                <circle cx="12" cy="7" r="4"></circle>
+                            </svg>
+                        </div>
+                        <h3>Nityam Patel</h3>
+                        <p class="team-role">   </p>
+                    </div>
+                    <div class="team-card">
+                        <div class="team-avatar">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                                <circle cx="12" cy="7" r="4"></circle>
+                            </svg>
+                        </div>
+                        <h3>Umang Patel</h3>
+                        <p class="team-role">   </p>
+                    </div>
+                    <div class="team-card">
+                        <div class="team-avatar">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                                <circle cx="12" cy="7" r="4"></circle>
+                            </svg>
+                        </div>
+                        <h3>Varun Patel</h3>
+                        <p class="team-role">   </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="om-icon">
+                    <span class="om-symbol">ॐ</span>
+                </div>
+                <span>Mudra Recognition Platform</span>
+            </div>
+            <p>Preserving and promoting the art of Bharatnatyam through technology</p>
+        </div>
+    </footer>
+    <script src="{{ url_for('static', filename='app_login.js') }}"></script>
+</body>
+</html>

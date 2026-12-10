@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MudraAI Learning Platform</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='learn.css') }}">
+</head>
+<body class="bg-cream">
+
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">
+                    <div class="om-icon">
+                        <span class="om-symbol">ॐ</span>
+                    </div>
+                    <span>HastaGuru</span>
+                </div>
+                <div class="nav-menu">
+                    <a href="/dashboard" class="nav-link">Dashboard</a>
+                    <a href="/recognition" class="nav-link">Recognition</a>
+                    <a href="/dictionary" class="nav-link">Dictionary</a>
+                    <a href="/learn" class="nav-link active">Learn</a>
+                    <a href="tech.html" class="nav-link">Technology</a>
+                </div>
+                <div class="nav-actions">
+                    <a href="index.html" class="btn btn-outline btn-sm">Logout</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div id="app" class="container-fluid p-4">
+        <div class="text-center mt-5">
+            <div class="spinner-border text-orange" role="status"></div>
+            <p class="mt-2 text-muted">Loading content...</p>
+        </div>
+    </div>
+
+    <script src="https://www.gstatic.com/firebasejs/9.15.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.15.0/firebase-firestore-compat.js"></script>
+    <script>
+    // This takes the data Flask sent and saves it into JS variables
+    const currentUsername = "{{ username }}"; 
+    const currentUid = "{{ uid }}";
+
+    console.log("Logged in as:", currentUsername);
+</script>
+    <script src="{{ url_for('static', filename='learn.js') }}"></script>
+</body>
+</html>

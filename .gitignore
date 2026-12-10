@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+/mudra_testing/serviceAccountKey.json
+.pytest_cache/

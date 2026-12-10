@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Mudra Testing Suite</title>
+    <style>
+        :root {
+            --bg-color: #FFF3E0;       
+            --header-text: #3E2723;    
+            --primary: #D84315;        
+            --primary-hover: #BF360C;
+            --card-bg: #FFFFFF;
+            --border-color: #FFE0B2;
+            --success: #2E7D32;
+        }
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--header-text);
+            display: flex; flex-direction: column; align-items: center; padding: 40px;
+        }
+        h1 {
+            text-transform: uppercase; letter-spacing: 2px; margin-bottom: 40px;
+            border-bottom: 3px solid var(--primary); padding-bottom: 10px;
+        }
+
+        .test-grid {
+            display: grid; gap: 25px; width: 100%; max-width: 700px;
+        }
+
+        .test-card {
+            background: var(--card-bg); padding: 30px; border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(62, 39, 35, 0.08);
+            display: flex; justify-content: space-between; align-items: center;
+            border: 2px solid var(--border-color);
+            transition: transform 0.3s;
+        }
+        .test-card:hover { transform: translateY(-5px); border-color: var(--primary); }
+
+        .test-info { display: flex; align-items: center; gap: 20px; }
+        
+        .checkbox {
+            width: 32px; height: 32px; border: 2px solid #ccc; border-radius: 50%;
+            display: flex; align-items: center; justify-content: center; 
+            color: white; font-weight: bold; font-size: 1.2rem;
+        }
+        /* Applied if test.is_completed is True */
+        .checked { background-color: var(--success); border-color: var(--success); }
+
+        .test-title { font-size: 1.3rem; font-weight: bold; color: var(--header-text); display: block; margin-bottom: 5px;}
+        .test-desc { font-size: 0.95rem; color: #6D4C41; }
+
+        .start-btn {
+            background: var(--primary); color: white; text-decoration: none; 
+            padding: 12px 30px; border-radius: 30px; font-weight: bold; transition: 0.3s;
+            text-transform: uppercase; letter-spacing: 1px; font-size: 0.9rem;
+        }
+        .start-btn:hover { background: var(--primary-hover); box-shadow: 0 5px 15px rgba(216, 67, 21, 0.3); }
+
+    </style>
+</head>
+<body>
+    <h1>Mudra Proficiency Tests</h1>
+
+    <div class="test-grid">
+        {% for test in tests %}
+        <div class="test-card">
+            <div class="test-info">
+                <!-- Check if completed directly from Firebase data -->
+                {% if test.is_completed %}
+                    <div class="checkbox checked">✓</div>
+                {% else %}
+                    <div class="checkbox"></div>
+                {% endif %}
+                
+                <div>
+                    <span class="test-title">{{ test.title }}</span>
+                    <span class="test-desc">{{ test.description }}</span>
+                </div>
+            </div>
+            <a href="/start_test/{{ test.id }}" class="start-btn">Start</a>
+        </div>
+        {% endfor %}
+    </div>
+</body>
+</html>

@@ -1,0 +1,476 @@
+{
+  "Alapadmam": {
+    "meaning": "Lotus Flower",
+    "description": "All fingers spread out gracefully like a blooming lotus.",
+    "uses": "Used to represent beauty, offering, and delicacy.",
+    "medic_uses": "Improves finger flexibility and palm openness.",
+    "category": "Asamyuta (Single Hand)",
+    "difficulty": "beginner",
+    "related": "Padmakosha, Mukulam, Mayura, Hamsapaksha"
+  },
+  "Aralam": {
+    "meaning": "Bent",
+    "description": "Index finger slightly bent while other fingers extended.",
+    "uses": "Used to show drinking, small objects, or delicacy.",
+    "medic_uses": "Enhances fine control of the index finger.",
+    "category": "Asamyuta (Single Hand)",
+    "difficulty": "beginner",
+     "related": "Chaturam, Kangulam, Chandrakala"
+  },
+  "Ardhachandran": {
+    "meaning": "Half Moon",
+    "description": "Thumb extended outward while other fingers held together.",
+    "uses": "Used to show blessings, weapons, and the moon.",
+    "medic_uses": "Strengthens the thumb and wrist.",
+    "category": "Asamyuta (Single Hand)",
+    "difficulty": "beginner",
+     "related":  "Chandrakala, Tripathaka, Trishulam"
+  },
+  "Ardhapathaka": {
+    "meaning": "Half Flag",
+    "description": "Ring finger bent while others extended.",
+    "uses": "Represents leaves, knives, or a flag.",
+    "medic_uses": "Improves ring finger independence.",
+    "category": "Asamyuta (Single Hand)",
+    "difficulty": "intermediate",
+     "related": "Pathaka, Tripathaka, Suchi"
+  },
+  "Bramaram": {
+    "meaning": "Bee",
+    "description": "Thumb and middle finger touch while index finger extends.",
+    "uses": "Represents a bee, buzzing, or small objects.",
+    "medic_uses": "Improves finger coordination.",
+    "category": "Asamyuta (Single Hand)",
+    "difficulty": "intermediate",
+     "related":  "Shukatundam, Chandrakala, Hamsasyam"
+  },
+  "Chandrakala": {
+    "meaning": "Digit of the Moon",
+    "description": "Index finger and thumb form a crescent.",
+    "uses": "Used for the moon, face direction, or measurement.",
+    "medic_uses": "Enhances thumb-index precision.",
+    "category": "Asamyuta (Single Hand)",
+    "difficulty": "beginner",
+     "related": "Ardhachandran, Suchi, Hamsasyam, Alapadmam"
+  },
+  "Chaturam": {
+    "meaning": "Four",
+    "description": "All fingers partially bent.",
+    "uses": "Used to show fear, small objects, or playfulness.",
+    "medic_uses": "Strengthens finger muscles.",
+    "category": "Asamyuta (Single Hand)",
+    "difficulty": "beginner",
+     "related": "Aralam, Kangulam, Kapith"
+  },
+  "Hamsapaksha": {
+    "meaning": "Swan Feather",
+    "description": "Thumb and little finger extended gracefully.",
+    "uses": "Used to show delicate actions.",
+    "medic_uses": "Improves pinky and thumb control.",
+    "category": "Asamyuta (Single Hand)",
+    "difficulty": "intermediate",
+     "related": "Hamsasyam, Alapadmam, Mayura"
+  },
+  "Hamsasyam": {
+    "meaning": "Swan Beak",
+    "description": "Thumb, index and middle finger brought together.",
+    "uses": "Used for holding small items.",
+    "medic_uses": "Improves fine grip control.",
+    "category": "Asamyuta (Single Hand)",
+    "difficulty": "intermediate",
+     "related":  "Hamsapaksha, Chandrakala, Mayura"
+  },
+  "Kangulam": {
+    "meaning": "Nest",
+    "description": "Fingers cupped to form a small nest-like shape.",
+    "uses": "Represents nest or holding objects.",
+    "medic_uses": "Improves palm flexibility.",
+    "category": "Asamyuta (Single Hand)",
+    "difficulty": "beginner",
+     "related": "Mukulam, Padmakosha, Mushti, Kapith"
+  },
+  "Kapith": {
+    "meaning": "Elephant apple",
+    "description": "Thumb held between bent index and middle fingers.",
+    "uses": "Represents Lakshmi and Saraswati.",
+    "medic_uses": "Strengthens grip and finger tension.",
+    "category": "Asamyuta (Single Hand)",
+    "difficulty": "advanced",
+     "related":  "Katakamukha_1, Katakamukha_2, Katakamukha_3"
+  },
+  "Katakamukha_1": {
+    "meaning": "Opening a bracelet 1",
+    "description": "Index, middle finger and thumb together.",
+    "uses": "Used for plucking flowers or wearing garlands.",
+    "medic_uses": "Enhances finger coordination.",
+    "category": "Asamyuta (Single Hand)",
+    "difficulty": "intermediate",
+     "related": "Katakamukha_2, Katakamukha_3, Kapith, Katakavardhana"
+  },
+  "Katakamukha_2": {
+    "meaning": "Opening a bracelet 2",
+    "description": "Variation with different pressure.",
+    "uses": "Used for holding objects.",
+    "medic_uses": "Strengthens finger grip.",
+    "category": "Asamyuta (Single Hand)",
+    "difficulty": "intermediate",
+     "related": "Katakamukha_1, Katakamukha_3, Kapith"
+  },
+  "Katakamukha_3": {
+    "meaning": "Opening a bracelet 3",
+    "description": "Another variation used in classical style.",
+    "uses": "Used in delicate actions.",
+    "medic_uses": "Good for finger flexibility.",
+    "category": "Asamyuta (Single Hand)",
+    "difficulty": "intermediate",
+     "related":  "Katakamukha_1, Katakamukha_2, Kapith"
+  },
+  "Katrimukha": {
+    "meaning": "Scissors face",
+    "description": "Middle and index fingers cross.",
+    "uses": "Represents cutting, division.",
+    "medic_uses": "Improves finger independence.",
+    "category": "Asamyuta (Single Hand)",
+    "difficulty": "advanced",
+     "related": "Kartariswastika, Tripathaka, Suchi"
+  },
+  "Mayura": {
+    "meaning": "Peacock",
+    "description": "Ring finger touches thumb while others extend.",
+    "uses": "Used for peacock, vomiting, or elegance.",
+    "medic_uses": "Strengthens wrist rotation.",
+    "category": "Asamyuta (Single Hand)",
+    "difficulty": "intermediate",
+     "related": "Alapadmam, Padmakosha, Hamsasyam"
+  },
+  "Mrigasirsha": {
+    "meaning": "Deer Head",
+    "description": "All fingertips brought together except thumb.",
+    "uses": "Used to show deer or gentle gestures.",
+    "medic_uses": "Improves hand relaxation.",
+    "category": "Asamyuta (Single Hand)",
+    "difficulty": "beginner",
+     "related": "Suchi, Tripathaka, Simhamukham, Mukulam"
+  },
+  "Mukulam": {
+    "meaning": "Bud",
+    "description": "All fingers together like a flower bud.",
+    "uses": "Food, offering, or budding flower.",
+    "medic_uses": "Improves finger strength.",
+    "category": "Asamyuta (Single Hand)",
+    "difficulty": "beginner",
+     "related": "Padmakosha, Alapadmam, Kangulam"
+  },
+  "Mushti": {
+    "meaning": "Fist",
+    "description": "All fingers bent into a tight fist.",
+    "uses": "Used for anger, holding objects.",
+    "medic_uses": "Strengthens wrist and forearm.",
+    "category": "Asamyuta (Single Hand)",
+    "difficulty": "beginner",
+     "related": "Sikharam, Shivalinga, Simhamukham"
+  },
+  "Padmakosha": {
+    "meaning": "Lotus bud",
+    "description": "Fingers curved to form a cupped shape.",
+    "uses": "Fruit, breast, vessel.",
+    "medic_uses": "Improves finger coordination.",
+    "category": "Asamyuta (Single Hand)",
+    "difficulty": "intermediate",
+     "related":  "Alapadmam, Mukulam, Kangulam"
+  },
+  "Pathaka": {
+    "meaning": "Flag",
+    "description": "All fingers extended and joined.",
+    "uses": "Clouds, river, forest.",
+    "medic_uses": "Strengthens entire palm.",
+    "category": "Asamyuta (Single Hand)",
+    "difficulty": "beginner",
+     "related": "Ardhapathaka, Tripathaka, Swastikam, Anjali"
+  },
+  "Sarpasirsha": {
+    "meaning": "Snake head",
+    "description": "Fingers pointing downward with curve.",
+    "uses": "Snake, applying paste.",
+    "medic_uses": "Improves finger flexibility.",
+    "category": "Asamyuta (Single Hand)",
+    "difficulty": "advanced",
+     "related":  "Shukatundam, Tamarachudam, Mayura, Padmakosha"
+  },
+  "Shukatundam": {
+    "meaning": "Parrot head",
+    "description": "Index bent with others straight.",
+    "uses": "Represents parrot or small objects.",
+    "medic_uses": "Good for index finger control.",
+    "category": "Asamyuta (Single Hand)",
+    "difficulty": "beginner",
+     "related": "Chandrakala, Sarpasirsha, Suchi"
+  },
+  "Sikharam": {
+    "meaning": "Peak",
+    "description": "Thumb raised while hand closed in fist.",
+    "uses": "Bow, pillar, husband.",
+    "medic_uses": "Strengthens thumb muscle.",
+    "category": "Asamyuta (Single Hand)",
+    "difficulty": "beginner",
+     "related": "Mushti, Trishulam, Tripathaka"
+  },
+  "Simhamukham": {
+    "meaning": "Lion Face",
+    "description": "Thumb out, middle and ring finger bent strongly.",
+    "uses": "Lion, ferocity.",
+    "medic_uses": "Strengthens hand tendons.",
+    "category": "Asamyuta (Single Hand)",
+    "difficulty": "advanced",
+     "related": "Sakata, Berunda, Mrigasirsha"
+  },
+  "Suchi": {
+    "meaning": "Pointing",
+    "description": "Index finger extended.",
+    "uses": "Numbers, direction.",
+    "medic_uses": "Improves index finger control.",
+    "category": "Asamyuta (Single Hand)",
+    "difficulty": "beginner",
+     "related": "Chandrakala, Tripathaka, Pathaka, Shukatundam"
+  },
+  "Tamarachudam": {
+    "meaning": "Lotus stem",
+    "description": "Ring finger raised while others bent.",
+    "uses": "Crown, flowers.",
+    "medic_uses": "Strengthens ring finger.",
+    "category": "Asamyuta (Single Hand)",
+    "difficulty": "intermediate",
+     "related": "Sarpasirsha, Mayura, Tripathaka"
+  },
+  "Tripathaka": {
+    "meaning": "Three Parts of the Flag",
+    "description": "Ring finger bent while others straight.",
+    "uses": "Crown, tree, fire.",
+    "medic_uses": "Improves hand coordination.",
+    "category": "Asamyuta (Single Hand)",
+    "difficulty": "beginner",
+     "related": "Pathaka, Trishulam, Suchi, Tamarachudam"
+  },
+  "Trishulam": {
+    "meaning": "Trident",
+    "description": "Three fingers extended outward.",
+    "uses": "Shiva’s trident.",
+    "medic_uses": "Strengthens fingers.",
+    "category": "Asamyuta (Single Hand)",
+    "difficulty": "advanced",
+     "related": "Tripathaka, Sikharam, Pathaka"
+  },
+    
+
+  "Anjali": {
+    "category": "Samyuta (Double Hand)",
+    "meaning": "Salutation",
+    "description": "Both palms joined together perfectly aligned at the center.",
+    "uses": "Used for greeting God, elders, teachers, and expressing respect.",
+    "medic_uses": "Helps reduce stress, induces calmness, and improves posture.",
+    "difficulty": "beginner",
+     "related": "Pushpaputa, Samputa, Shanka, Shivalinga"
+  },
+
+  "Berunda": {
+    "category": "Samyuta (Double Hand)",
+    "meaning": "Two-headed Bird",
+    "description": "Hands crossed at the wrists with both palms open and facing outward.",
+    "uses": "Represents the mythical two-headed bird and powerful divine energy.",
+    "medic_uses": "Enhances hand–eye coordination and wrist flexibility.",
+    "difficulty": "advanced",
+     "related": "Garuda, Matsya, Nagabandha, Sakata"
+  },
+
+  "Chakra": {
+    "category": "Samyuta (Double Hand)",
+    "meaning": "Wheel",
+    "description": "Both palms placed together with fingers interlocked at the base, forming a circular shape.",
+    "uses": "Represents the Sudarshana Chakra of Vishnu or any circular object.",
+    "medic_uses": "Improves finger joint mobility and supports palm expansion.",
+    "difficulty": "advanced",
+     "related": "Shanka, Swastikam, Nagabandha"
+  },
+
+  "Garuda": {
+    "category": "Samyuta (Double Hand)",
+    "meaning": "Eagle",
+    "description": "Hands crossed with thumbs linked and fingers spread wide like wings.",
+    "uses": "Used to depict Garuda, the eagle-vehicle of Vishnu.",
+    "medic_uses": "Strengthens finger tendons and increases wrist endurance.",
+    "difficulty": "advanced",
+     "related": "Berunda, Matsya, Karkatta"
+  },
+
+  "Kapotam": {
+    "category": "Samyuta (Double Hand)",
+    "meaning": "Dove or Pigeon",
+    "description": "Both palms joined but with a small hollow space inside, like holding a gentle object.",
+    "uses": "Used in prayer, devotion, and soft offerings.",
+    "medic_uses": "Promotes palm relaxation and reduces finger tension.",
+    "difficulty": "beginner",
+     "related":  "Anjali, Pushpaputa, Kilaka"
+  },
+
+  "Karkatta": {
+    "category": "Samyuta (Double Hand)",
+    "meaning": "Crab",
+    "description": "Fingers of both hands interlocked and tightened like crab claws.",
+    "uses": "Represents gathering, mixing, or strong gripping actions.",
+    "medic_uses": "Strengthens inter-finger muscles and improves hand stability.",
+    "difficulty": "intermediate",
+     "related": "Khatva, Nagabandha, Garuda"
+  },
+
+  "Kartariswastika": {
+    "category": "Samyuta (Double Hand)",
+    "meaning": "Crossed Scissors",
+    "description": "Hands crossed at the wrist with both in Kartarimukha mudra.",
+    "uses": "Represents trees, branches, or two separate paths crossing.",
+    "medic_uses": "Enhances coordination between both hands and improves joint flexibility.",
+    "difficulty": "advanced",
+     "related":  "Katrimukha, Swastikam, Chakra"
+  },
+
+  "Katakavardhana": {
+    "category": "Samyuta (Double Hand)",
+    "meaning": "Increasing Bracelet",
+    "description": "Both hands in Katakamukha mudra, brought close together.",
+    "uses": "Used to represent embracing, holding garlands, and welcoming movements.",
+    "medic_uses": "Improves symmetrical finger movement and balance between hands.",
+    "difficulty": "intermediate",
+     "related": "Katakamukha_1, Katakamukha_2, Katakamukha_3, Anjali"
+  },
+
+  "Khatva": {
+    "category": "Samyuta (Double Hand)",
+    "meaning": "Bed or Cot",
+    "description": "Both hands placed apart horizontally with palms facing down and fingers extended.",
+    "uses": "Used to show a bed, platform, or resting space.",
+    "medic_uses": "Encourages wrist strength and stabilizes forearm posture.",
+    "difficulty": "beginner",
+     "related": "Karkatta, Pasha, Shivalinga"
+  },
+
+  "Kilaka": {
+    "category": "Samyuta (Double Hand)",
+    "meaning": "Affection",
+    "description": "Fingers of both hands interlocked gently without tension.",
+    "uses": "Used to show love, friendship, affection, and playfulness.",
+    "medic_uses": "Helps relieve finger stress and promotes emotional relaxation.",
+    "difficulty": "beginner",
+     "related": "Kapotam, Anjali, Pasha"
+  },
+
+  "Kurma": {
+    "category": "Samyuta (Double Hand)",
+    "meaning": "Tortoise",
+    "description": "Hands placed together, palms touching, fingers bent inward like a tortoise shell.",
+    "uses": "Represents the divine tortoise (Kurma Avatar) or slow movement.",
+    "medic_uses": "Improves finger curl control and hand muscle strength.",
+    "difficulty": "intermediate",
+     "related": "Matsya, Nagabandha, Pasha"
+  },
+
+  "Matsya": {
+    "category": "Samyuta (Double Hand)",
+    "meaning": "Fish",
+    "description": "Thumbs crossed while hands form a fish-like shape with gently curved fingers.",
+    "uses": "Represents fish, water movement, or aquatic themes.",
+    "medic_uses": "Strengthens thumb joints and enhances fluid finger movements.",
+    "difficulty": "intermediate",
+     "related":  "Kurma, Garuda, Nagabandha"
+  },
+
+  "Nagabandha": {
+    "category": "Samyuta (Double Hand)",
+    "meaning": "Serpent Bond",
+    "description": "Fingers of both hands interlocked with wrists crossed, resembling entwined serpents.",
+    "uses": "Represents snakes, binding, tying, or the Nagas in mythology.",
+    "medic_uses": "Enhances wrist flexibility and strengthens finger interlocking control.",
+    "difficulty": "advanced",
+     "related":  "Matsya, Pasha, Karkatta, Sakata"
+  },
+
+  "Pasha": {
+    "category": "Samyuta (Double Hand)",
+    "meaning": "Noose",
+    "description": "Both hands in a loop shape, forming a circle with fingers bent inward.",
+    "uses": "Shows binding, attachment, affection, or capturing actions.",
+    "medic_uses": "Improves finger mobility and grip coordination.",
+    "difficulty": "intermediate",
+     "related": "Nagabandha, Kurma, Karkatta, Samputa"
+  },
+
+  "Pushpaputa": {
+    "category": "Samyuta (Double Hand)",
+    "meaning": "Flower Offering",
+    "description": "Both palms cupped together upwards, like holding flowers or sacred items.",
+    "uses": "Used for offering flowers, receiving blessings, or sacred rituals.",
+    "medic_uses": "Promotes relaxation of palm muscles and reduces finger strain.",
+    "difficulty": "beginner",
+     "related": "Anjali, Kapotam, Samputa"
+  },
+
+  "Sakata": {
+    "category": "Samyuta (Double Hand)",
+    "meaning": "Cart or Demon Face",
+    "description": "Both hands held forward with little and ring fingers bent, thumbs touching; resembles a demon face.",
+    "uses": "Represents demons or large creatures in storytelling.",
+    "medic_uses": "Enhances hand strength and coordination between inner fingers.",
+    "difficulty": "advanced",
+     "related":  "Simhamukham, Berunda, Nagabandha"
+  },
+
+  "Samputa": {
+    "category": "Samyuta (Double Hand)",
+    "meaning": "Container",
+    "description": "Hands cupped together tightly, forming a closed container.",
+    "uses": "Used to depict secrecy, hiding objects, or holding precious items.",
+    "medic_uses": "Boosts finger and palm strength while improving fine grip control.",
+    "difficulty": "intermediate",
+     "related": "Pushpaputa, Pasha, Shanka"
+  },
+
+  "Shanka": {
+    "category": "Samyuta (Double Hand)",
+    "meaning": "Conch",
+    "description": "Hands form a conch shape: fingers of one hand wrapped around the thumb of the other.",
+    "uses": "Used to show blowing a conch, ritual worship, or divine sound.",
+    "medic_uses": "Improves thumb flexibility and strengthens wrist rotation muscles.",
+    "difficulty": "intermediate",
+     "related": "Chakra, Pushpaputa, Shivalinga"
+  },
+
+  "Shivalinga": {
+    "category": "Samyuta (Double Hand)",
+    "meaning": "Symbol of Shiva",
+    "description": "Left hand forms a base (Pataka), and right hand forms the fist (Mushti) placed on top.",
+    "uses": "Used to depict Lord Shiva, devotion, and sacred rituals.",
+    "medic_uses": "Engages both hands and supports balanced muscle movement.",
+    "difficulty": "intermediate",
+     "related": "Mushti, Pathaka, Shanka, Khatva"
+  },
+
+  "Swastikam": {
+    "category": "Samyuta (Double Hand)",
+    "meaning": "Crossed Auspicious Mark",
+    "description": "Arms crossed at the wrist with both hands in Pataka mudra.",
+    "uses": "Represents a sacred cross symbol, unity, and auspiciousness.",
+    "medic_uses": "Enhances arm coordination and strengthens forearm posture.",
+    "difficulty": "advanced",
+     "related": "Pathaka, Chakra, Kartariswastika"
+  },
+
+  "Varaha": {
+    "category": "Samyuta (Double Hand)",
+    "meaning": "Boar (Avatar of Vishnu)",
+    "description": "Hands arranged to mimic the form of a boar’s face with curved fingers and extended thumbs.",
+    "uses": "Used to depict Varaha Avatar and powerful protection.",
+    "medic_uses": "Develops finger curvature strength and improves wrist endurance.",
+    "difficulty": "advanced",
+     "related": ""
+  }
+   
+ 
+}
